@@ -1,0 +1,904 @@
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+EDITAL No 01/2022
+ELETROBRAS TERMONUCLEAR S.A. -
+28
+ELETRONUCLEAR
+PROFISSIONAL DE NÍVEL SUPERIOR
+FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - O candidato recebeu do fiscal o seguinte material:
+a) este CADERNO DE QUESTÕES, com o enunciado das 60 (sessenta) questões objetivas, sem repetição ou falha, com a
+seguinte distribuição:
+CONHECIMENTOS BÁSICOS
+CONHECIMENTOS ESPECÍFICOS
+LÍNGUA PORTUGUESA II LÍNGUA INGLESA II
+Questões Pontos Questões Pontos Questões Pontos
+1 a 15 1,0 cada 16 a 25 1,0 cada 26 a 60 1,0 cada
+Total: 15,0 pontos Total: 10,0 pontos
+Total: 35,0 pontos
+Total: 25,0 pontos
+Total: 60,0 pontos
+b) CARTÃO-RESPOSTA destinado às respostas das questões objetivas formuladas nas provas.
+02 - O candidato deve verificar se este material está em ordem e se o seu nome e o seu número de inscrição conferem com os que
+aparecem no CARTÃO-RESPOSTA. Caso não esteja e os dados não confiram, o fato deve ser IMEDIATAMENTE notificado
+ao fiscal.
+03 - Após a conferência, o candidato deverá assinar, no espaço próprio do CARTÃO-RESPOSTA, com caneta esferográfica de
+tinta preta, fabricada em material transparente.
+04 - No CARTÃO-RESPOSTA, a marcação das letras correspondentes às respostas certas deve ser feita cobrindo a letra e
+preenchendo todo o espaço compreendido pelos círculos, com caneta esferográfica de tinta preta, fabricada em material
+transparente, de forma contínua e densa. A leitura ótica do CARTÃO-RESPOSTA é sensível a marcas escuras; portanto,
+os campos de marcação devem ser preenchidos completamente, sem deixar claros.
+Exemplo:
+05 - O candidato deve ter muito cuidado com o CARTÃO-RESPOSTA, para não o DOBRAR, AMASSAR ou MANCHAR. O
+CARTÃO-RESPOSTA SOMENTE poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+06 - Imediatamente após a autorização para o início das provas, o candidato deve conferir se este CADERNO DE QUESTÕES está
+em ordem e com todas as páginas. Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+07 - As questões objetivas são identificadas pelo número que se situa acima de seu enunciado.
+08 - Para cada uma das questões objetivas, são apresentadas 5 alternativas classificadas com as letras (A), (B), (C), (D) e (E); só
+uma responde adequadamente ao quesito proposto. O candidato só deve assinalar UMA RESPOSTA: a marcação em mais
+de uma alternativa anula a questão, MESMO QUE UMA DAS RESPOSTAS ESTEJA CORRETA.
+09 - SERÁ ELIMINADO deste Concurso Público o candidato que:
+a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato;
+b) portar ou usar, durante a realização das provas, aparelhos sonoros, fonográficos, de comunicação ou de registro,
+eletrônicos ou não, tais como agendas, relógios de qualquer natureza, notebook, transmissor de dados e mensagens,
+máquina fotográfica, telefones celulares, pagers, microcomputadores portáteis e/ou similares;
+c) se ausentar da sala em que se realizam as provas levando consigo o CADERNO DE QUESTÕES e/ou o CARTÃO-RESPOSTA;
+d) se recusar a entregar o CADERNO DE QUESTÕES e/ou o CARTÃO-RESPOSTA, quando terminar o tempo estabelecido;
+e) não assinar a LISTA DE PRESENÇA e/ou o CARTÃO-RESPOSTA.
+Obs. O candidato só poderá ausentar-se do recinto das provas após 2 (duas) horas contadas a partir do efetivo início das mes-
+mas. Por motivos de segurança, o candidato NÃO PODERÁ LEVAR O CADERNO DE QUESTÕES, a qualquer momento.
+10 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu CARTÃO-RESPOSTA. Os rascunhos e as marca-
+ções assinaladas no CADERNO DE QUESTÕES NÃO SERÃO LEVADOS EM CONTA.
+11 - O candidato deve, ao terminar as provas, entregar ao fiscal o CADERNO DE QUESTÕES e o CARTÃO-RESPOSTA e
+ASSINAR A LISTA DE PRESENÇA.
+12 - O TEMPO DISPONÍVEL PARA ESTAS PROVAS DE QUESTÕES OBJETIVAS É DE 4 (QUATRO) HORAS E 30 (TRINTA)
+MINUTOS, já incluído o tempo para marcação do seu CARTÃO-RESPOSTA, findo o qual o candidato deverá, obrigatoria-
+mente, entregar o CARTÃO-RESPOSTA e o CADERNO DE QUESTÕES.
+13 - As questões e os gabaritos das Provas Objetivas serão divulgados a partir do primeiro dia útil após sua realização, no ende-
+reço eletrônico da FUNDAÇÃO CESGRANRIO (http://www.cesgranrio.org.br).
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+CONHECIMENTOS BÁSICOS 1
+Em seu desenvolvimento temático, depois de se referir
+LÍNGUA PORTUGUESA II ao estudo da ONU sobre a função das novas tecnologias
+no mundo globalizado, o texto desenvolve a ideia de que
+Entulho eletrônico: risco iminente para (A) a obsolescência programada é a fabricação intencio-
+a saúde e o ambiente nal de um produto para que se torne obsoleto e force
+o consumidor a adquirir uma nova geração.
+1 Os resíduos de equipamentos eletroeletrônicos (B) a presença de metais e substâncias tóxicas em muitos
+(lixo eletroeletrônico) são, por definição, produtos que componentes provoca riscos à saúde e ao meio am-
+têm componentes elétricos e eletrônicos e que, por biente.
+razões de obsolescência (perspectiva ou programa- (C) eletrodomésticos, equipamentos médicos, brinque-
+da) e impossibilidade de conserto, são descartados dos, sistemas de alarme, automação e controle são
+pelos consumidores. Os exemplos mais comuns são exemplos de aparelhos eletroeletrônicos.
+televisores e equipamentos de informática e telefo- (D) o lixo eletroeletrônico é formado por resíduos de equi-
+nia, mas a lista inclui eletrodomésticos, equipamen- pamentos eletroeletrônicos, como computadores e
+tos médicos, brinquedos, sistemas de alarme, auto-
+celulares.
+mação e controle.
+(E) os consumidores preocupam-se em satisfazer suas
+2 Obsolescência programada é a decisão intencio- necessidades sem refletir sobre os efeitos do consu-
+nal de fabricar um produto que se torne obsoleto ou
+mo crescente dos eletroeletrônicos.
+não funcional após certo tempo, para forçar o consu-
+midor a comprar uma nova geração desse produto.
+2
+Já a obsolescência perspectiva é uma forma de re-
+Com base no conteúdo desenvolvido e na sua forma de
+duzir a vida útil de produtos ainda funcionais. Nesse
+apresentação, conclui-se que o texto tem o objetivo de
+caso, são lançadas novas gerações com aparência
+(A) analisar de forma crítica as soluções dos governantes
+inovadora e pequenas mudanças funcionais, dando
+para reduzir a acumulação de resíduos tóxicos.
+à geração em uso aspecto de ultrapassada, o que
+(B) apresentar ao leitor propostas para reduzir os efeitos
+induz o consumidor à troca.
+3 O lixo eletroeletrônico é mais um desafio que se do entulho eletrônico sobre a humanidade.
+soma aos problemas ambientais da atualidade. O (C) descrever características dos produtos eletroeletrôni-
+consumidor raramente reflete sobre as consequên- cos considerados obsoletos pelo mercado.
+cias do consumo crescente desses produtos, preo- (D) conscientizar o leitor dos perigos relacionados ao
+cupando-se em satisfazer suas necessidades. Afinal, excesso de produtos eletroeletrônicos no meio am-
+eletroeletrônicos são tidos como sinônimos de melhor biente.
+qualidade de vida, e a explosão da indústria da infor- (E) relatar episódios que sirvam como exemplificação dos
+mação é uma força motriz da sociedade, oferecendo conceitos científicos discutidos.
+ferramentas para rápidos avanços na economia e no
+desenvolvimento social. O mundo globalizado impõe 3
+uma constante busca de informações em tempo real, A obsolescência perspectiva é definida no texto como a(o)
+e a sua interação com novas tecnologias traz maio-
+(A) decisão intencional de fabricar um produto que se tor-
+res oportunidades e benefícios, segundo estudo da
+ne obsoleto após um determinado tempo para condi-
+Organização das Nações Unidas (ONU). Tudo isso
+cionar a compra de outro.
+exerce um fascínio irresistível para os jovens.
+(B) redução da vida útil de um produto funcional pelo lan-
+4 Dois aspectos justificam a inclusão dos eletroe-
+çamento de novas gerações com aparência inovadora
+letrônicos entre as preocupações da ONU: as vendas
+e pequenas mudanças.
+crescentes, em especial nos mercados emergentes
+(C) retirada do mercado de peças de reposição de um
+(inclusive o Brasil), e a presença de metais e substân-
+produto para forçar o consumidor a comprar um outro
+cias tóxicas em muitos componentes, trazendo risco
+mais caro.
+à saúde e ao meio ambiente. Segundo a ONU, são
+(D) descarte de aparelhos eletrônicos pelos consumido-
+gerados hoje 150 milhões de toneladas de lixo ele-
+res por impossibilidade de conserto dos defeitos de
+troeletrônico por ano, e esse tipo de resíduo cresce
+funcionamento.
+a uma velocidade três a cinco vezes maior que a do
+(E) aumento na produção de resíduos tóxicos devido à
+lixo urbano.
+produção desenfreada de lixo eletroeletrônico com-
+posto por metais pesados.
+AFONSO, J. C. Revista Ciência Hoje, n. 314, maio 2014. São
+Paulo: SBPC. Disponível em: https://cienciahoje.periodicos.ca-
+pes.gov.br/storage/acervo/ch/ch_314.pdf. Adaptado.
+2
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+4 9
+No texto, os dois primeiros parágrafos estabelecem entre No 3o parágrafo, no trecho “a explosão da indústria da
+si a seguinte relação: informação é uma força motriz da sociedade”, a palavra
+(A) apresentação de problema / definição de conceitos destacada pode ser substituída, sem prejuízo de sentido,
+(B) definição de termos / exemplificação de casos por
+(C) proposição de tese / desenvolvimento de argumentos (A) infalível
+(D) situação hipotética / comprovação por evidências (B) obrigatória
+(E) relato de caso / explicitação de motivação
+(C) abrangente
+(D) imprescindível
+5
+(E) impulsionadora
+No trecho do 2o parágrafo “fabricar um produto que se
+torne obsoleto ou não funcional após certo tempo, para
+10
+forçar o consumidor a comprar uma nova geração desse
+A concordância verbal está de acordo com a norma-padrão
+produto”, a palavra destacada pode ser substituída, man-
+da Língua Portuguesa em:
+tendo-se a mesma circunstância, pela expressão
+(A) Devido à baixa qualidade dos aparelhos, precisam-
+(A) de modo a
+-se de leis que obriguem os fabricantes a ressarcir
+(B) por causa de
+os consumidores insatisfeitos com suas compras na
+(C) na condição de
+internet.
+(D) apesar de
+(E) em vez de (B) De acordo com os estudiosos da área de tecnologia e
+consumo, dividem-se os tipos de obsolescência em
+6 perspectiva e programada.
+No trecho “Tudo isso exerce um fascínio irresistível para (C) Em função do tipo de lixo eletroeletrônico, constata-
+os jovens.” (parágrafo 3), a palavra que apresenta o sen- ram-se, nos últimos anos, pelos tipos de aparelhos
+tido contrário ao da palavra destacada é descartados, o hábito dos consumidores de substituir
+(A) atração aparelhos celulares todo ano.
+(B) encanto (D) Nas lojas virtuais de grandes empresas de varejo,
+(C) repulsa atendem-se a consumidores de todas as regiões do
+(D) sedução país, tendo em vista a facilidade de acesso e de en-
+(E) embevecimento trega.
+(E) Com base nas estatísticas de reclamações nas ins-
+7 tituições de proteção aos consumidores, avaliam-se
+No texto, o referente do termo ou expressão em destaque que as empresas de telefonia estejam à frente nas lis-
+está corretamente explicitado, entre colchetes, no trecho: tas de insatisfação.
+(A) “Nesse caso, são lançadas novas gerações com apa-
+rência inovadora e pequenas mudanças funcionais.” 11
+[obsolescência programada] - parágrafo 2 O acento grave indicativo de crase está empregado de
+(B) “O consumidor raramente reflete sobre as consequên- acordo com a norma-padrão da Língua Portuguesa na pa-
+cias do consumo crescente desses produtos”. [lixo lavra destacada em:
+eletroeletrônico] - parágrafo 3
+(A) A falta de incentivo direto a setores destinados à re-
+(C) “preocupando-se em satisfazer suas necessidades.”
+ciclar o lixo é um entrave para solucionar o problema
+[consumidor] - parágrafo 3
+urbano.
+(D) “e sua interação com novas tecnologias traz maiores
+(B) A indústria brasileira de informática cresce à uma taxa
+oportunidades e benefícios”. [constante busca] - pará-
+de 20% a 25% ao ano, superior ao que acontece em
+grafo 3
+média no mundo todo.
+(E) “e esse tipo de resíduo cresce a uma velocidade”
+(C) As empresas fabricantes de eletrodomésticos preci-
+[substâncias tóxicas] - parágrafo 4
+sam se adequar à regras mais justas em relação ao
+mercado consumidor.
+8
+No trecho do 3o parágrafo “segundo estudo da Organiza- (D) O efeito dos fatores climáticos sobre o lixo eletrônico
+ção das Nações Unidas”, a palavra destacada expressa leva à liberação de componentes tóxicos nas águas,
+ideia de na atmosfera e no solo.
+(E) Os países desenvolvidos multam os fabricantes por
+(A) condição
+produtos que têm vida útil reduzida, o que os torna
+(B) concessão
+(C) conformidade temerosos à leis mais severas.
+(D) causalidade
+(E) temporalidade
+3
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+12 15
+O emprego da vírgula está plenamente de acordo com as De acordo com as exigências da norma-padrão da Língua
+exigências da norma-padrão da Língua Portuguesa em: Portuguesa, a palavra destacada está corretamente em-
+(A) Caso sejam priorizadas medidas de proteção ao meio pregada em:
+ambiente, a substituição dos lixões por uma forma (A) Os estudiosos na área de tecnologia e as empresas
+adequada para tratar o lixo será benéfica. de desenvolvimento de softwares estão interessadas
+(B) Em todo o mundo há uma preocupação com a ma- na ampliação do uso da internet em nossa sociedade.
+neira de descartar o lixo por isso, é sempre preferível (B) As instituições escolares encontram bastantes moti-
+corrigir nossos hábitos. vos para inserir computadores e celulares nas escolas
+(C) O aterro sanitário apresenta inúmeras vantagens, públicas e privadas para a melhoria do ensino.
+como a redução da poluição porém, há desvantagens, (C) O acesso a empregos formais e a redução das taxas
+como o seu alto custo. de pobreza precisam ser abordadas com urgência
+(D) O lixo eletrônico encontrado, em televisores, rádios, nos planejamentos governamentais.
+geladeiras, celulares, pilhas compromete a saúde pú- (D) A preocupação com o aparecimento de novas pande-
+blica. mias tem se tornado extremamente imperativas para
+(E) O lixo hospitalar decorrente do atendimento médico manter a saúde da população.
+a seres humanos ou animais, acarreta muitos proble- (E) Os empresários compraram uniformes azuis-marinhos
+mas de saúde pública. para os trabalhadores responsáveis pela manutenção
+da limpeza dos escritórios.
+13
+A palavra destacada está adequada ao contexto da frase,
+de acordo com o seu significado dicionarizado, em:
+(A) A despensa dos alunos ocorreu com maior frequência
+durante a pandemia da Covid-19 do que no mês des-
+tinado às férias.
+(B) A explanação do orador foi recebida com descrição
+pelos estudiosos nos seminários sobre a globalização.
+(C) O tráfego internacional de animais silvestres preju-
+dica a conservação das espécies, contribuindo para
+aumentar os que estão em extinção.
+(D) Os deputados devem cumprir completamente o man-
+dato durante o tempo estipulado pela legislação elei-
+toral.
+O
+(E) Várias personalidades apresentam nomes que são
+H
+grafados com apóstrofe, entre elas o marido da Prin-
+N
+cesa Isabel, o Conde d´Eu.
+U
+C
+14
+S
+De acordo com as exigências da norma-padrão da Língua
+A
+Portuguesa, o verbo destacado está corretamente empre-
+R
+gado em:
+(A) A maior parte dos canais de streaming identificam as
+preferências dos internautas por filmes de romance,
+terror ou comédia.
+(B) Para evitar as fake news, atribuem-se aos diferentes
+tipos de usuários a decisão de só acreditar nas notí-
+cias que têm fonte segura e identificável.
+(C) De acordo com pesquisas de comportamento, menos
+de 1% da juventude apresentam baixos índices de
+rejeição às redes sociais.
+(D) Para incrementar o comércio eletrônico, anuncia-se
+permanentemente produtos que interessam ao con-
+sumidor, com base na análise das preferências.
+(E) Inúmeros dados pessoais para a elaboração de um
+mapeamento das características e dos gostos dos
+usuários tem sido solicitados por sites suspeitos.
+4
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+LÍNGUA INGLESA II 8 While environmental opposition may have been
+the primary force hindering nuclear development in
+The controversial future of nuclear power in the U.S. the 1980s and 90s, now the biggest challenge may
+be costs. Few nuclear plants have been built in the
+Lois Parshley
+U.S. recently because they are very expensive to
+build here, which makes the price of their energy high.
+1 President Joe Biden has set ambitious goals for
+9 Jacopo Buongiorno, a professor of nuclear
+fighting climate change: To cut U.S. carbon emissions
+science and engineering at MIT, led a group of
+in half by 2030 and to have a net-zero carbon economy
+scientists who recently completed a two-year study
+by 2050. The plan requires electricity generation – the
+examining the future of nuclear energy in the U.S.
+easiest economic sector to green, analysts say – to
+and western Europe. They found that “without cost
+be carbon-free by 2035.
+reductions, nuclear energy will not play a significant
+2 A few figures from the U.S. Energy Information
+role” in decarbonizing the power sector.
+Administration (EIA) illustrate the challenge. In
+10 “In the West, the nuclear industry has substantially
+2020 the United States generated about four trillion
+lost its ability to build large plants,” Buongiorno says,
+kilowatt-hours of electricity. Some 60 percent of that
+pointing to Southern Company’s effort to add two new
+came from burning fossil fuels, mostly natural gas, in
+reactors to Plant Vogtle in Waynesboro, Georgia.
+some 10,000 generators, large and small, around the
+They have been under construction since 2013, are
+country. All of that electricity will need to be replaced -
+now billions of dollars over budget - the cost has more
+and more, because demand for electricity is expected
+than doubled - and years behind schedule. In France,
+to rise, especially if we power more cars with it.
+ranked second after the U.S. in nuclear generation, a
+3 Renewable energy sources like solar and
+new reactor in Flamanville is a decade late and more
+wind have grown faster than expected; together
+than three times over budget.
+with hydroelectric, they surpassed coal for the first
+11 “We have clearly lost the know-how to build
+time ever in 2019 and now produce 20 percent of
+traditional gigawatt-scale nuclear power plants,”
+U.S. electricity. In February the EIA projected that
+Buongiorno says. Because no new plants were built
+renewables were on track to produce more than 40
+in the U.S. for decades, he and his colleagues found,
+percent by 2050 - remarkable growth, perhaps, but
+the teams working on a project like Vogtle haven’t
+still well short of what’s needed to decarbonize the
+had the learning experiences needed to do the job
+grid by 2035 and forestall the climate crisis.
+efficiently. That leads to construction delays that drive
+4 This daunting challenge has recently led some
+up costs.
+environmentalists to reconsider an alternative they
+12 Elsewhere, reactors are still being built at lower
+had long been wary of: nuclear power.
+cost, “largely in places where they build projects on
+5 Nuclear power has a lot going for it. Its carbon
+budget, and on schedule,” Finan explains. China and
+footprint is equivalent to wind, less than solar, and
+South Korea are the leaders. (To be fair, several of
+orders of magnitude less than coal. Nuclear power
+China’s recent large-scale reactors have also had
+plants take up far less space on the landscape than
+cost overruns and delays.)
+solar or wind farms, and they produce power even
+13 “The cost of nuclear power in Asia has been a
+at night or on calm days. In 2020 they generated as
+quarter, or less, of new builds in the West,” Finan says.
+much electricity in the U.S. as renewables did, a fifth
+Much lower labor costs are one reason, according
+of the total.
+to both Finan and the MIT report, but better project
+6 But debates rage over whether nuclear should be
+management is another.
+a big part of the climate solution in the U.S. The majority
+of American nuclear plants today are approaching Available at: https://www.nationalgeographic.com/environment/
+article/nuclear-plants-are-closing-in-the-us-should-we-build-more.
+the end of their design life, and only one has been
+Retrieved on: Feb. 3, 2022. Adapted.
+built in the last 20 years. Nuclear proponents are
+now banking on next-generation designs, like small,
+modular versions of conventional light-water reactors,
+16
+or advanced reactors designed to be safer, cheaper,
+In the fragment of paragraph 1 “The plan requires electricity
+and more flexible.
+generation – the easiest economic sector to green, analysts
+7 “We’ve innovated so little in the past half-century,
+say – to be carbon-free by 2035”, to green means to
+there’s a lot of ground to gain,” says Ashley Finan,
+the director of the National Reactor Innovation Center (A) be adapted to the political goals of ambitious rulers.
+at the Idaho National Laboratory. Yet an expansion (B) generate more electricity using non renewable sources.
+of nuclear power faces some serious hurdles, and (C) boost the consumption of fossil fuels such as natural
+the perennial concerns about safety and long-lived gas.
+radioactive waste may not be the biggest: Critics (D) become less harmful or more sensitive to the
+also say nuclear reactors are simply too expensive environment.
+and take too long to build to be of much help with the (E) reduce greenhouse gas emissions by promoting the
+climate crisis. use of nuclear power.
+5
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+17 22
+In the fragment of paragraph 2 “because demand for In the fragment of paragraph 7 “and the perennial
+electricity is expected to rise, especially if we power more concerns about safety and long-lived radioactive waste
+cars with it”, is expected to rise is used to may not be the biggest”, may not be expresses a(n)
+(A) give strong advice. (A) possibility
+(B) express lack of necessity. (B) obligation
+(C) anticipate a probable event. (C) necessity
+(D) certainty
+(D) warn about a clear obligation.
+(E) ability
+(E) communicate absolute certainty.
+23
+18
+According to Jacopo Buongiorno, one of the reasons why
+“This daunting challenge”, in paragraph 4, refers to the
+it is more expensive to build large nuclear plants in the
+(A) use of solar and wind power to produce 20% of the
+West is that
+U.S. electricity.
+(A) their cost has more than doubled in European countries.
+(B) exclusive use of renewables to generate electricity in
+(B) their construction faces constant delays that increase
+the U.S. by 2050.
+costs.
+(C) sudden rise of renewable energy sources in the U.S. in
+(C) most of the teams working on the projects are effectively
+the last decade.
+trained.
+(D) insertion of nuclear power in the U.S. electricity grid in
+(D) a group of MIT scientists has lost the expertise to build
+the next fifty years.
+these plants.
+(E) goal of achieving a carbon-free electricity grid in the (E) new nuclear plants are difficult to build because of
+U.S. by 2035 to fight the climate crisis. complex Asian technologies.
+19 24
+In the fragment of paragraph 5 “Nuclear power has a lot In paragraph 12, the author affirms “(To be fair, several
+going for it” means that the use of nuclear power of China’s recent large-scale reactors have also had cost
+(A) presents many advantageous qualities. overruns and delays)”, in order to
+(B) generates some doubts about its efficiency. (A) clarify that China has also faced problems with the
+(C) constitutes a real threat to national security. construction of large-scale nuclear reactors.
+(D) raises severe concerns about potential accidents. (B) praise China’s capacity of building large-scale nuclear
+(E) provokes negative reactions among environmentalists. reactors fast and effectively.
+(C) explain that China is more efficient that South Korea
+20 when building large-scale nuclear reactors.
+In the fragment of paragraph 5 “and they produce power (D) support the view that China and South Korea can build
+even at night or on calm days”, they refers to projects on budget and on schedule.
+(E) discuss the reasons why China and South Korea can
+(A) “environmentalists” (paragraph 4)
+build nuclear reactors at a lower cost.
+(B) “nuclear power plants” (paragraph 5)
+(C) “solar or wind farms” (paragraph 5)
+25
+(D) “calm days” (paragraph 5)
+In the last paragraph, the author states that “Much lower
+(E) “renewables” (paragraph 5)
+labor costs are one reason, according to both Finan and
+the MIT report, but better project management is another.”
+21
+because he believes that
+Based on the meanings in the text, the two items that
+(A) both Finan and the MIT report are absolutely wrong in
+express synonymous ideas are
+their conclusions.
+(A) surpassed (paragraph 3) – fell behind (B) it is difficult to determine the reasons why nuclear
+(B) remarkable (paragraph 3) – extraordinary power costs less in Asia.
+(C) wary (paragraph 4) – careless (C) nuclear power is cheaper in Asia just because of better
+(D) proponents (paragraph 6) – critics project management.
+(E) hurdles (paragraph 7) – advantages (D) neither project management nor labor costs explain
+the low cost of nuclear energy in Asia.
+(E) lower labor costs are just part of the reason why
+nuclear power is less expensive in Asia.
+6
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+CONHECIMENTOS ESPECÍFICOS 29
+Um empreendedor, que pretende apresentar projetos de
+pequeno e médio valores para a Administração Pública,
+26
+analisa quais seriam os requisitos para atingir seu objetivo.
+No contexto das diretrizes de gestão de riscos, apresenta-
+das na norma ABNT NBR ISO 31000:2018, o processo de Ele, então, verifica que, nos termos da Lei no 13.303/2016,
+avaliação de um risco engloba as três seguintes etapas: é dispensável a realização de licitação por empresas pú-
+(A) escopo, contexto e critério; análise de risco; tratamen- blicas e sociedades de economia mista para obras e ser-
+to de riscos viços de engenharia no valor de até R$ 100.000,00 (cem
+(B) escopo, contexto e critério; identificação de risco; aná- mil reais), desde que não se refiram a parcelas de uma
+lise de risco mesma
+(C) identificação de risco; análise de risco; tratamento de (A) fração
+risco (B) unidade
+(D) identificação de risco; análise de risco; avaliação de (C) integridade
+risco (D) relação
+(E) análise de risco; avaliação de riscos; tratamento de (E) obra
+risco
+30
+27
+Um engenheiro gerencia uma pequena empresa de cons-
+No contexto da norma ABNT NBR ISO 31000:2018, a
+trução que vem crescendo com a realização de projetos
+análise de riscos tem como propósito compreender a na-
+públicos e privados.
+tureza do risco, sendo conveniente que nessa análise se-
+Com um novo projeto em vista, ele toma conhecimento
+jam considerados fatores como os enumerados a seguir:
+de que, nos termos da Lei no 13.303/2016, o orçamen-
+(A) probabilidade de eventos e consequências; complexi-
+to de referência do custo global de obras e serviços de
+dade e conectividade; sensibilidade e níveis de con-
+engenharia deverá ser obtido a partir de custos unitários
+fiança
+de insumos ou serviços menores ou iguais à mediana de
+(B) probabilidade de eventos e consequências; simplici-
+dade e interdependências; sensibilidade e níveis de seus correspondentes no Sistema Nacional de Pesquisa
+confiança de Custos e
+(C) simplicidade e interdependências; fatores temporais; (A) Referências de Obras
+sensibilidade e níveis de confiança (B) Parâmetros da Construção
+(D) probabilidade de eventos e consequências; fatores (C) Índices da Construção Civil
+temporais; eficácia de medidas de controle futuras (D) Normas das Obras
+(E) simplicidade e interdependências; fatores temporais; (E) Permissões de Construção
+eficácia de medidas de controle futuras
+31
+28 Considere um desenho inicialmente na escala 1:1. Após
+Entre os conceitos apresentados na norma ABNT ISO sofrer uma ampliação de 1000%, o desenho ampliado foi
+31000:2018, encontra-se o de gestão de riscos, que en-
+reduzido a 20%, e o desenho resultante foi novamente
+volve um(a)
+reduzido a 50%.
+(A) tratamento de riscos, o qual deve ser implementado
+A escala final do desenho ficou em
+para que os agentes atuem no controle da probabili-
+(A) 1:1
+dade simultaneamente ao controle de consequências.
+(B) 1:2
+(B) controle de riscos, que é uma medida que inclui o his-
+(C) 1:5
+tórico de acidentes, não se limitando a qualquer pro-
+(D) 1:0,1
+cesso, política, dispositivo ou prática.
+(E) 1:0,5
+(C) análise de riscos, que pode ser realizada em vários
+graus de detalhamento e complexidade, dependendo
+32
+do propósito, da disponibilidade e da confiabilidade da
+Usando somente os algarismos significativos, o registro
+informação.
+0,007500 m é equivalente a
+(D) avaliação de riscos, em que se comparam os resulta-
+dos advindos da identificação dos riscos com os crité- (A) 0,7500 x 10-2 m
+rios estabelecidos para os níveis de ação. (B) 0,75 x 10-2 m
+(E) identificação dos riscos, que tem como objetivo de-
+(C) 7,500 x 10-3 m
+crescer o número de acidentes ocorridos no passado,
+estabelecendo séries históricas e taxas de frequência. (D) 7,5 x 10-3 m
+(E) 75 x 10-4 m
+7
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+33 36
+As lojas L1 e L2 possuem, cada uma delas, N peças em A integral no tempo da potência associada a um corpo de
+seu estoque, enquanto o estoque da loja L3 está vazio. massa m constante, deslocando-se a uma velocidade v e
+Metade do estoque de L1 e um quarto do estoque de L2 sujeito a uma força resultante F, é dada por
+são transferidos para L3, formando o novo estoque de L3.
+Esse novo estoque de L3 é dividido em três grupos com (A) Fv
+a mesma quantidade de peças e, de um desses grupos,
+é retirado um quinto do total de peças do novo estoque (B) ma
+de L3.
+(C) mv
+Quantas peças permaneceram nesse grupo do qual as
+peças foram retiradas?
+(D) mav
+3N 1
+(A) (E) mv2
+20 2
+N
+(B)
+20 37
+A aceleração tangencial máxima de um veículo de massa
+3N m = 500 kg, com potência P = 500 kW, deslocando-se em
+(C)
+10 linha reta com velocidade v = 180 km/h, é de, aproxima-
+damente:
+N
+(D) (A) 0,2 g
+10
+(B) 2 g
+N (C) 20 g
+(E)
+(D) 1 g
+5
+(E) 5 g
+34
+38
+A derivada no tempo da quantidade de movimento linear
+O momento de inércia de um corpo de massa m quilogra-
+de um corpo de massa m e velocidade v é dada por
+mas e raio de giração k metros em torno de um eixo que
+passa pelo seu centro de massa é dado por
+dv
+(A) m +mv
+dt
+(A) m k
+dv
+(B) m +ma (B) k m
+dt
+(C) km
+dm
+(C)
+v+mv2
+(D) km
+dt
+(E) k2m
+dm
+(D) v+ma
+dt
+39
+(E) mv + ma Considere a matriz de rotação R de um ângulo ψǂ 0 em
+torno do eixo Z.
+35
+O número irracional p está escrito a seguir com 15 casas  cosψ sen ψ 0
+ 
+decimais. R= -sen ψ cosψ 0
+ 
+p = 3,141592653589793   0 0 1 
+Truncando p na 5a casa decimal e arredondando p na
+5a casa decimal, obtêm-se, respectivamente, os registros Essa matriz de rotação é tal que
+(A) 3,14160 e 3,14160 (A) R-1 = RT
+(B) 3,14160 e 3,14159 (B) R-1 = R
+(C) 3,14159 e 3,14159
+(C) RT = R
+(D) 3,14159 e 3,14160
+(D) R-1 = I
+(E) 3,14159 e 3,14161
+(E) RT = I
+8
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+40 43
+Ao representar a função y = x0,5 em um sistema de eixos A análise de cadeias críticas em Gerenciamento de Pro-
+ortogonais com escalas logarítmicas (escala log-log), ob- jetos descreve a “Lei de Parkinson”, que estabelece que
+tém-se um gráfico que é uma os colaboradores tendem a usar o tempo disponível com
+(A) parábola com concavidade positiva outras atividades, em vez daquelas que são previstas nos
+(B) hipérbole com concavidade negativa projetos, deixando as atividades projetadas para serem
+(C) reta com coeficiente angular positivo realizadas em cima da hora.
+(D) reta com coeficiente angular negativo Os gerentes de projetos atribuem uma maior probabilida-
+(E) reta com coeficiente angular nulo de de que a Lei de Parkinson (ou postergações) ocorra
+em ambientes que sejam:
+41 (A) ambientes matriciais, com controle de entregas e tem-
+Uma empresa se posiciona no mercado face a forças ex- pos, com um único projeto sendo executado por vez.
+ternas que irão afetar seu desempenho e a participação (B) ambientes matriciais, nos quais os colaboradores po-
+de mercado (market share) que ela consegue conquistar dem decidir livremente sobre as tarefas e os projetos
+e manter. Essas forças externas são conhecidas em Pla- nos quais vão trabalhar.
+nejamento Estratégico como as forças de Porter. (C) ambientes matriciais, com controles de entregas e
+Essas forças externas, que servem de base para o plane- tempos para a realização de projetos múltiplos.
+jamento estratégico, são: (D) altamente hierarquizados, com estruturas de coman-
+(A) poder de barganha face a clientes e fornecedores, do claras e departamentos separados entre si.
+existência de produtos substitutos, intensidade da (E) ambientes hierarquizados, em que vários departa-
+concorrência, taxas de câmbio e legislação trabalhista mentos têm tarefas compartilhadas.
+(B) poder de barganha face a clientes e fornecedores,
+existência de produtos substitutos, intensidade da 44
+concorrência, taxas de câmbio, legislação trabalhista O período de retorno de um projeto é definido como sendo
+e legislação fiscal o período de tempo necessário para que um investimento
+(C) poder de barganha face a clientes e fornecedores, recupere seu desembolso inicial, em termos de lucros ou
+existência de produtos substitutos, intensidade da economias. Um banco está planejando a instalação de
+concorrência, barreiras de entrada de novos concor- máquinas de distribuição automática de bilhetes (ATM) e
+rentes e legislação trabalhista estima que cada máquina custe R$ 90.0000,00. O banco
+(D) poder de barganha face a clientes e fornecedores, estima ainda que cada máquina instalada resulte na
+existência de produtos substitutos, intensidade da economia de um caixa de banco, que custa anualmente
+concorrência, barreiras de entrada de novos concor- R$ 30.000,00. Cada ATM tem um custo operacional anual
+rentes, legislação trabalhista e legislação fiscal de R$ 4.000,00, e a taxa de inflação projetada do ano é
+(E) poder de barganha face a clientes e fornecedores, de 10%.
+existência de produtos substitutos, intensidade da Nesse cenário, qual será o período de retorno de um pro-
+concorrência, barreiras de entrada de novos concor- jeto de instalação de dez máquinas ATM?
+rentes e barreiras de saída do mercado. (A) 1,5 ano
+(B) 2 anos
+42 (C) 2,7 anos
+A empresa ABC fabrica papéis a partir da polpa de árvo- (D) 3,5 anos
+res silvestres. Devido à crescente demanda de mercado (E) 5 anos
+por papéis de imprimir e de escrever, ela deverá proceder
+a uma expansão de sua capacidade produtiva de celulo- 45
+se. Ela investiu em florestas plantadas e na criação de As empresas utilizam estruturas analíticas de risco (EAR),
+uma nova unidade fabril, expandindo sua capacidade de em conjunto com estruturas analíticas de projeto (EAP),
+400.000 ton./ano de celulose para 550.000 ton./ano. para ajudar as equipes de gerenciamento a identificar e
+De acordo com o Planejamento de Capacidade em Pro- analisar riscos.
+cessos Produtivos, qual seria o processo de produção Numa estrutura analítica de riscos de projetos, os requisi-
+mais adequado à nova fábrica? tos, a tecnologia, os desempenhos e a confiabilidade são
+(A) Massa considerados elementos
+(B) Grandes lotes (A) técnicos
+(C) Pequenos lotes (B) externos
+(D) Série ou linha (C) organizacionais
+(E) Fluxo contínuo (D) administrativos
+(E) de gerenciamento
+9
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+46 49
+Uma fábrica de tornos mecânicos recebe encomendas Uma empresa monta torres de transmissão elétrica e re-
+mensais, pré-fixadas em contrato, de 200 tornos mecâ- cebeu uma encomenda para montagem de uma linha com
+nicos por mês, num período de dez meses. Cada torno 300 torres de tipo treliça, com uma linha de 765 kV de
+mecânico utiliza duas prensas metálicas de 10 polegadas circuito único, com doze condutores amarrados de isola-
+cada. O departamento de compras deve adquirir as placas dores suspensos na barra transversal, para cada torre de
+metálicas no mercado, utilizando o método do lote eco- transmissão. O tempo de realização do projeto foi estima-
+nômico de compras. Sabe-se que cada colocação de um do em 12 meses, com a colocação das torres distribuídas
+pedido de compra custa R$ 50,00. O custo médio mensal uniformemente a cada mês. Foi pedido ao engenheiro
+de manter as placas metálicas em estoque é estimado em de produção que indicasse qual seria o melhor momento
+R$ 0,10, por peça em estoque. para comprar os condutores, considerando os custos de
+Quantas unidades de prensas metálicas devem ser adqui- colocação de pedidos e o custo de manter os condutores
+ridas para minimizar os custos de aquisição e os custos em estoque, usando o método de Silver Meal.
+de manutenção dos estoques? Esse método indicou que as compras de menor custo se-
+(A) 1.037 riam aquelas nas quais os custos
+(B) 1.415 (A) médios mensais de compra e de estocagem são míni-
+(C) 1.600 mos.
+(D) 2.000 (B) médios mensais de compra e de estocagem pondera-
+(E) 2.050 dos pelo volume da demanda são mínimos.
+(C) médios mensais de compra são inferiores aos custos
+47 médios mensais de estocagem.
+As certificações de qualidade ISO cobrem um amplo es- (D) médios mensais de estocagem são inferiores aos cus-
+pectro de práticas gerenciais aplicadas à melhoria de qua- tos médios mensais de compra.
+lidade, segurança e controle do impacto ambiental. (E) absolutos mensais de compra e de estocagem para
+cada aquisição são mínimos.
+Na família de certificações ISO, a certificação que se apli-
+ca de forma específica ao gerenciamento da qualidade,
+por organizações que fornecem produtos e serviços rele- 50
+vantes para a segurança nuclear da cadeia de suprimen- As metodologias ágeis são técnicas que contribuem para
+tos do setor de energia nuclear, é a o processo de gestão de projetos de elevada incerteza,
+com maior agilidade, interação e entregas com prazos
+(A) ISO 9001
+curtos.
+(B) ISO 14001
+(C) ISO 19443 O conceito de agilidade é melhor descrito como
+(D) ISO 26000 (A) habilidade de entregar um projeto de forma rápida, no
+(E) ISO 45001 menor custo e prazo possíveis.
+(B) habilidade de realizar o planejamento preditivo, para
+48 reduzir os riscos com o cronograma do projeto.
+Numa empresa que compete no mercado aberto, a pro- (C) habilidade de reagir e de se adaptar a mudanças de
+dução visa a disponibilizar seus produtos com a melhor forma mais rápida do que a taxa dessas mudanças.
+qualidade, a custos competitivos, com menores tempos (D) atuação eficiente, ou seja, fazer mais com menos.
+de entrega e com flexibilidade para aumentar e diminuir a (E) capacidade de se estruturar de forma hierárquica, ba-
+quantidade de produtos, de acordo com a demanda. Qua- seada no comando e no controle.
+lidade, custos, tempos e flexibilidade são chamados de
+prioridades competitivas. 51
+A teoria de trade off afirma que a estratégia de uma em- Na metodologia scrum, são realizados cinco eventos es-
+presa face à concorrência deve ser pecíficos (reuniões), com duração máxima definida para
+criar cadência e regularidade, e para minimizar a necessi-
+(A) aumentar a qualidade de seus produtos, antes de
+dade de reuniões emergenciais, aumentando a eficiência
+competir em custos, tempos e flexibilidade.
+do processo de desenvolvimento de produtos.
+(B) aumentar a qualidade e reduzir os custos, antes de
+competir em tempos e flexibilidade. Um desses eventos é a reunião diária, que deve ser de,
+(C) escolher uma prioridade competitiva e desenvolver no máximo,
+uma a uma, de forma sucessiva, em qualquer ordem. (A) 5 minutos
+(D) escolher uma prioridade competitiva e desenvolver (B) 10 minutos
+uma a uma, de forma sucessiva, necessariamente nes- (C) 15 minutos
+ta ordem: qualidade, tempos, flexibilidade e custos. (D) 20 minutos
+(E) reduzir os custos de produção, antes de competir em (E) 30 minutos
+qualidade, tempos e flexibilidade.
+10
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+52 55
+Em 2000, foi lançado na BM&F Bovespa, hoje B3, o seg- Duas amostras aleatórias são retiradas de duas po-
+mento de listagem denominado Novo Mercado, o qual se
+pulações distintas e independentes. A amostra de
+firmou como um segmento destinado à negociação de
+tamanho 4, {X , X , X , X }, da primeira população, é com-
+ações de empresas que adotam, voluntariamente, práti- 1 2 3 4
+cas de governança corporativa adicionais às que são exi- posta de variáveis aleatórias independentes, normalmen-
+gidas pela legislação brasileira. Entre outras medidas, o te distribuídas, com média 5 e variância 20. A amostra de
+Novo Mercado, desde a mudança no regulamento ocorri- tamanho 5, {Y , Y , Y , Y , Y }, da segunda população, é
+da em 2018, impõe às empresas listadas nesse segmento 1 2 3 4 5
+também composta de variáveis aleatórias independentes,
+a implantação de funções de compliance, auditoria interna
+normalmente distribuídas com média 8 e variância 35.
+e gerenciamento de
+(A) finanças Definindo-se F(z) = P(Z < z) como a função de distribui-
+(B) riscos ção de uma variável aleatória Z normal padrão, e X e Y
+4 5
+(C) pessoas
+como as médias das duas amostras, qual o valor de
+(D) fraudes
+P(Y - X > 4)?
+(E) relações com investidores 5 4
+53  2
+No ano de 2001, um grupo formado por 17 grandes es- (A) F   - 2   
+pecialistas em desenvolvimento de software se reuniu em
+Utah, nos Estados Unidos, em uma estação de esqui, para
+discutir uma nova forma de gerar melhores resultados em  3
+seus projetos. Eles buscavam uma alternativa ao método (B) F  -  
+ 6 
+vigente até então, o qual dava resultados em ambientes
+extremamente estáveis e sem incerteza. Os representan-
+tes do grupo já haviam concebido anteriormente diferen-
+ 55
+tes métodos para gerenciar o desenvolvimento de produ- (C) F  -  
+tos, os quais seguiam valores e princípios semelhantes.  55 
+O método vigente ao qual os especialistas se referiam e
+para o qual buscavam uma alternativa é o
+ 73 2
+(A) Extreme Programming (D) F  -  
+ 40 
+(B) Feature-Driven Development
+(C) Lean Development
+(D) Waterfall
+ 15
+(E) Scrum (E) F  -  
+ 15 
+54
+Seja X uma variável aleatória com distribuição de Pareto
+com parâmetros 3 e 2, ou seja, a função de densidade de
+probabilidade é dada por 56
+Um gestor considera o desenvolvimento da cooperação
+24
+ , x≥2 entre empresas como estratégia fundamental para lidar
+f(x)=x 4
+com a “turbulência ambiental”, derivada da complexidade
+
+ 0 , x<2 e interdependência crescentes do mundo moderno. Na
+escolha da sua estratégia colaborativa, ele optou por uma
+Qual o valor da mediana de X?
+associação econômica (um acordo comercial) entre duas
+ou mais empresas, de ramos iguais, com o objetivo de
+(A) 3
+reunir seus recursos para realizar uma tarefa específica,
+(B) 12
+durante um período determinado.
+9 Essa estratégia é denominada
+(C)
+2 (A) Lobby
+(B) Holding
+(D) 316
+(C) Cross-Contracting
+(D) Joint Venture
+(E) 548 (E) Pools de Patente
+11
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+ELETRONUCLEAR
+57 58
+Com o intuito de desenvolver um plano de contingência, Um empresário apresenta projeto de patrocínio para pes-
+um gestor fez um levantamento das possíveis oportuni- soas jurídicas que atuam em atividades desportivas de
+dades e ameaças do ambiente competitivo de sua orga- alto padrão.
+nização.
+Nos termos do Código de Conduta Ética e Integridade
+Ele identificou as seguintes ameaças: Profissional e Organizacional da Eletronuclear, para a
+(A) extensão da marca/reputação em outras áreas ou seleção de convênios, termos ou contratos de patrocínio
+produtos; aumento da concorrência local, nacional ou com pessoa física ou com pessoa jurídica para promoção
+internacional; redução nas barreiras à entrada; explo- de atividades culturais, sociais, esportivas e educacionais,
+ração de novos segmentos de mercado devem ser adotados critérios
+(B) aumento dos custos trabalhistas ou dos insumos; ex- (A) populares
+pansão internacional; aproveitamento de vantagens (B) próprios
+de custo ou de diferenciação; crescimento lento da (C) promocionais
+demanda (D) transparentes
+(C) aplicação das suas capacitações de pesquisa e de- (E) lucrativos
+senvolvimento; integração vertical (para frente ou
+para trás); redução da rivalidade entre os concorren- 59
+tes; mudanças desfavoráveis na legislação Um pesquisador estuda os instrumentos normativos que
+(D) pressões de grupos de interesse ou de entidades de estabelecem critérios para a conduta em determinadas
+classe; mudanças na tecnologia (se a empresa não organizações.
+as domina); aquisição de outras empresas; mudanças
+Sendo assim, ele verifica que, nos termos do Código de
+favoráveis nas preferências dos consumidores
+Conduta Ética e Integridade Profissional e Organizacional
+(E) aumento da concorrência local, nacional ou interna-
+da Eletronuclear, a proteção e o respeito aos dados pes-
+cional; novos formatos de concorrência; mudanças
+soais atendem ao princípio ético da
+desfavoráveis nas preferências dos consumidores;
+(A) impessoalidade
+aumentos dos custos trabalhistas ou dos insumos
+(B) razoabilidade
+(C) dignidade da pessoa humana
+(D) verdade
+(E) publicidade
+60
+Considere o cronograma do Projeto Y de uma empresa representado na forma de diagrama de rede, visto na Figura abai-
+xo, e dentro da ideia de Caminho Crítico, no qual o S, em cada tarefa, define o número de semanas previsto para tarefa
+(Exemplo: S:1-> tarefa dura 1 semana).
+Cronograma do Projeto Y da empresa
+Qual será o tempo total (em semanas) do caminho crítico desse projeto?
+(A) 8 (B) 9 (C) 10 (D) 11 (E) 12
+12
+PROFISSIONAL DE NÍVEL SUPERIOR FORMAÇÃO: ENGENHEIRO DE PRODUÇÃO
+www.pciconcursos.com.br
+pcimarkpci MjgwNDowNzg4OjAzMDM6ZjQwMDpjZDlmOmM4NzY6MDEzYzo2NzY2:U3VuLCAyNyBBcHIgMjAyNSAwNjowMjoyNyAtMDMwMA==
+O
+H
+N
+U
+C
+S
+A
+R
+www.pciconcursos.com.br
