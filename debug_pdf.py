@@ -4,7 +4,7 @@ import re
 # --- CONFIGURAÇÃO ---
 # Coloque aqui o nome exato do arquivo PDF que está falhando
 
-nome_raw = r"G:\Meu Drive\aprendizado\concursos\eng.producao\provas_anteriores\2022\ELETRONUCLEAR-prova.pdf"
+nome_raw = r"G:\Meu Drive\aprendizado\concursos\eng.producao\provas_anteriores\2022\petrobras-gabarito.pdf"
 
 NOME_DO_PDF = nome_raw.replace("\\", "/")
 
